@@ -1,0 +1,95 @@
+body {
+    background-color: #0f172a;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    color: white;
+}
+
+.chat-container {
+    width: 400px;
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+h1 {
+    text-align: center;
+}
+
+#chat-box {
+    background: #334155;
+    height: 300px;
+    padding: 15px;
+    border-radius: 10px;
+    overflow-y: auto;
+    margin-bottom: 15px;
+}
+
+.bot-message {
+    background: #2563eb;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.input-area {
+    display: flex;
+}
+
+#user-input {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+}
+
+#send-btn {
+    margin-left: 10px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    background: #2563eb;
+    color: white;
+}
+
+#send-btn:hover {
+    background: #1d4ed8;
+}
+.user-message {
+    text-align: right;
+    margin: 10px 0;
+}
+
+.user-message span {
+    background: #22c55e;
+    padding: 10px;
+    border-radius: 10px;
+    display: inline-block;
+}
+
+.bot-message {
+    margin: 10px 0;
+}
+
+.bot-message span {
+    background: #2563eb;
+    padding: 10px;
+    border-radius: 10px;
+    display: inline-block;
+}
+
+.typing {
+    color: #cbd5e1;
+    font-style: italic;
+    margin: 10px 0;
+}
+.time {
+    font-size: 12px;
+    color: #94A3B8;
+    margin-top: 5px;
+}
